@@ -1,0 +1,15 @@
+name: VideoPlugin
+version: 1.0.0
+main: de.fxm.videoplugin.VideoPlugin
+api-version: '1.21'
+author: fxm
+description: Spielt Videos aus einem Ordner auf Karten-Bildschirmen ab
+commands:
+  video:
+    description: Video-Bildschirme verwalten und Videos abspielen
+    usage: /video <create|delete|play|stop|list>
+    permission: videoplugin.admin
+permissions:
+  videoplugin.admin:
+    description: Darf Video-Bildschirme erstellen und Videos abspielen
+    default: op

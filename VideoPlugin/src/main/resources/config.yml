@@ -1,0 +1,11 @@
+# Pfad zu ffmpeg ("ffmpeg" reicht, wenn es im PATH liegt)
+ffmpeg: ffmpeg
+
+# Bilder pro Sekunde (empfohlen: 5, 10 oder 20; 10 ist ein guter Kompromiss)
+fps: 10
+
+# Maximale Anzahl Karten pro Bildschirm (Breite * Hoehe)
+max-tiles: 48
+
+# Spieler innerhalb dieser Entfernung (Bloecke) sehen das Video
+view-distance: 48
